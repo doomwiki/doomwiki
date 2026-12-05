@@ -1,4 +1,5 @@
-# Bots and download agents
+# Bots and download agents:
+
 User-agent: Mediapartners-Google*
 Disallow: /
 
@@ -77,43 +78,105 @@ Disallow: /
 User-agent: WebReaper
 Disallow: /
 
-User-agent: Bytespider
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
+# SEO et all:
 
 User-agent: AhrefsBot
+User-agent: AhrefsSiteAudit
 Disallow: /
 
-# Command line tools that should be manually configured and not run in their default modes
+User-agent: Barkrowler
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSEOBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: MauiBot
+Disallow: /
+
+User-agent: SemrushBot
+User-agent: SiteAuditBot
+User-agent: SplitSignalBot
+Disallow: /
+
+# AI et all:
+
+#User-agent: Amazonbot # Cloudflare
+#Allow: Amzn-SearchBot
+#Disallow: /
+
+#User-agent: Applebot
+#Allow: /
+
+#User-agent: Bravebot
+#Allow: /
+
+User-agent: Brightbot
+Disallow: /
+
+#User-agent: Bytespider # Cloudflare
+#Disallow: /
+
+#User-agent: ClaudeBot # Cloudflare
+#User-agent: Claude-Web # Cloudflare
+#Allow: Claude-User
+#Allow: Claude-SearchBot
+#Disallow: /
+
+User-agent: FacebookBot
+#Allow: facebookexternalhit
+Disallow: /
+
+#User-agent: meta-externalagent # Cloudflare
+#Allow: meta-externalfetcher
+#Allow: meta-webindexer
+User-agent: meta-externalads
+User-agent: Muse
+Disallow: /
+
+#User-agent: GPTBot # Cloudflare
+#Allow: ChatGPT-User
+#Allow: OAI-SearchBot
+#Disallow: /
+
+User-agent: Grok
+Disallow: /
+
+User-agent: LinkupBot
+Disallow: /
+
+#User-agent: omgili # Cloudflare
+#Disallow: /
+
+#User-agent: PerplexityBot
+#User-agent: Perplexity-User
+#Allow: /
+
+User-agent: Reflectionbot
+Disallow: /
+
+User-agent: TerraCotta
+Disallow: /
+
+User-agent: ThinkBot
+Disallow: /
+
+# Command line tools that should be manually configured and not run in their default modes:
 User-agent: wget
 Disallow: /
 
 User-agent: grub-client
 Disallow: /
 
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: OAI-SearchBot
-Disallow: /
-
-User-agent: TerraCotta
-Disallow: /
-
-User-agent: BLEXBot
-Disallow: /
-
-User-agent: facebookexternalhit
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
+# Search engines:
 User-agent: bingbot
 Crawl-delay: 3
 
@@ -126,7 +189,7 @@ Crawl-delay: 5
 User-agent: ImagesiftBot
 Crawl-delay: 5
 
-# Main rule; allow all except /w/images/cache; specify sitemap
+# Main rule; allow all except /w/images/cache etc.
 User-agent: *
 # Block unnecessary MediaWiki paths to improve crawl efficiency
 Disallow: /w/api.php
@@ -143,5 +206,6 @@ Disallow: /w/vendor/
 Disallow: /w/serialized/
 # Allow clean URLs
 Allow: /wiki/
+
 # Specify sitemaps
 Sitemap: https://doomwiki.org/w/sitemap.xml
